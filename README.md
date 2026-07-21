@@ -1,0 +1,2 @@
+# ZXTmusic
+一个基于Javascript，PHP，以NeteaseCloudMusicApi为后端支撑的简洁前端音乐播放器
